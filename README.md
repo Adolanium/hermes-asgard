@@ -9,10 +9,10 @@
   **Twelve Norse gods for your Hermes desktop.**
 
   Twelve themes for Hermes Desktop, carved in runestone and wood. Each god fills the carving with their own colour,
-  brings their own lettering, and sets the HERMES AGENT name on a runic band:
+  and brings their own lettering:
   Odin's red runes, Thor's lightning, Loki's green fire, Heimdall's rainbow.
 
-  <sub>FOR <a href="https://github.com/NousResearch/hermes-agent">HERMES DESKTOP</a> &nbsp;·&nbsp; COMMUNITY THEMES &nbsp;·&nbsp; VERSION 0.1.0</sub>
+  <sub>FOR <a href="https://github.com/NousResearch/hermes-agent">HERMES DESKTOP</a> &nbsp;·&nbsp; COMMUNITY THEMES &nbsp;·&nbsp; VERSION 0.3.0</sub>
 
   <br /><br />
 
@@ -26,7 +26,7 @@
 
 You need Hermes Desktop 0.22.2 or later. You don't need a terminal.
 
-**1. Install.** In Hermes Desktop, open **Capabilities → Plugins** and click **Install from Git**. Paste this address, click **Review repository**, then install:
+**1. Install.** In Hermes Desktop, open **Hermes Market → Plugins** (**Capabilities → Plugins** in the classic interface) and click **Install from Git**. Paste this address, click **Review repository**, then install:
 
 ```text
 https://github.com/Adolanium/hermes-asgard
@@ -45,7 +45,7 @@ If it asks whether to enable the plugin, either answer works. That switch is for
 
 </details>
 
-**2. Turn it on.** **Asgard** now appears in **Capabilities → Plugins**. Flip its **Desktop** switch on. Desktop plugins installed from a package start turned off, and this is the step people miss.
+**2. Turn it on.** **Asgard** now appears in **Hermes Market → Plugins**. Flip its **Desktop** switch on. Desktop plugins installed from a package start turned off, and this is the step people miss.
 
 **3. Pick a god.** Type this in the message box and press Enter:
 
@@ -59,13 +59,13 @@ The whole app changes on the spot, with no restart. Try `/skin loki` next, or pl
 
 Click a card to see the full window.
 
-| [![Odin: granite and runic red, the all-father](media/cards/odin.png?v=0.1.0)](media/shots/odin.png?v=0.1.0) | [![Thor: dark oak and lightning blue, the thunderer](media/cards/thor.png?v=0.1.0)](media/shots/thor.png?v=0.1.0) |
+| [![Odin: granite and runic red, the all-father](media/cards/odin.png?v=0.3.0)](media/shots/odin.png?v=0.3.0) | [![Thor: dark oak and lightning blue, the thunderer](media/cards/thor.png?v=0.3.0)](media/shots/thor.png?v=0.3.0) |
 |:---:|:---:|
-| [![Freyja: birch, amber and rose, goddess of love and war](media/cards/freyja.png?v=0.1.0)](media/shots/freyja.png?v=0.1.0) | [![Loki: black stone and green fire, the trickster](media/cards/loki.png?v=0.1.0)](media/shots/loki.png?v=0.1.0) |
-| [![Frigg: mist blue and silver, the queen who knows all fates](media/cards/frigg.png?v=0.1.0)](media/shots/frigg.png?v=0.1.0) | [![Baldur: sunlit straw and gold, the shining god](media/cards/baldur.png?v=0.1.0)](media/shots/baldur.png?v=0.1.0) |
-| [![Tyr: rust iron on dark stone, the god of oaths](media/cards/tyr.png?v=0.1.0)](media/shots/tyr.png?v=0.1.0) | [![Heimdall: night blue and rainbow, the watchman](media/cards/heimdall.png?v=0.1.0)](media/shots/heimdall.png?v=0.1.0) |
-| [![Hel: bone pale and shadow, queen of the dead](media/cards/hel.png?v=0.1.0)](media/shots/hel.png?v=0.1.0) | [![Skadi: snow and ice blue, the huntress of the mountains](media/cards/skadi.png?v=0.1.0)](media/shots/skadi.png?v=0.1.0) |
-| [![Freyr: harvest gold on dark oak, lord of sun and rain](media/cards/freyr.png?v=0.1.0)](media/shots/freyr.png?v=0.1.0) | [![Bragi: violet mead and silver, the god of poetry](media/cards/bragi.png?v=0.1.0)](media/shots/bragi.png?v=0.1.0) |
+| [![Freyja: birch, amber and rose, goddess of love and war](media/cards/freyja.png?v=0.3.0)](media/shots/freyja.png?v=0.3.0) | [![Loki: black stone and green fire, the trickster](media/cards/loki.png?v=0.3.0)](media/shots/loki.png?v=0.3.0) |
+| [![Frigg: mist blue and silver, the queen who knows all fates](media/cards/frigg.png?v=0.3.0)](media/shots/frigg.png?v=0.3.0) | [![Baldur: sunlit straw and gold, the shining god](media/cards/baldur.png?v=0.3.0)](media/shots/baldur.png?v=0.3.0) |
+| [![Tyr: rust iron on dark stone, the god of oaths](media/cards/tyr.png?v=0.3.0)](media/shots/tyr.png?v=0.3.0) | [![Heimdall: night blue and rainbow, the watchman](media/cards/heimdall.png?v=0.3.0)](media/shots/heimdall.png?v=0.3.0) |
+| [![Hel: bone pale and shadow, queen of the dead](media/cards/hel.png?v=0.3.0)](media/shots/hel.png?v=0.3.0) | [![Skadi: snow and ice blue, the huntress of the mountains](media/cards/skadi.png?v=0.3.0)](media/shots/skadi.png?v=0.3.0) |
+| [![Freyr: harvest gold on dark oak, lord of sun and rain](media/cards/freyr.png?v=0.3.0)](media/shots/freyr.png?v=0.3.0) | [![Bragi: violet mead and silver, the god of poetry](media/cards/bragi.png?v=0.3.0)](media/shots/bragi.png?v=0.3.0) |
 
 ## Switch any time
 
@@ -115,10 +115,11 @@ The skins are generated from the same art as the Desktop themes: `python3 cli/bu
 
 - **One install, twelve themes.** All twelve ship in a single plugin. There's nothing to choose at install time and nothing extra to download later.
 - **Carved, then coloured.** The art is incised runestone, oak and birch in the Viking styles, with the grooves filled in each god's colour: red runes for Odin, lightning for Thor, green fire for Loki, a rainbow for Heimdall.
-- **A frame of its own.** The HERMES AGENT wordmark sits on a runic band with notched knotwork edges, the active tab becomes a small shield, and the dividers are double cut lines.
+- **A frame of its own.** The active tab becomes a small shield, and an empty new chat opens under the god's carving.
 - **Your light or dark setting can't break the art.** Each theme keeps its own palette in both modes. Four are light (Freyja, Frigg, Baldur and Skadi); the other eight are dark.
 - **Nothing leaves your machine.** The art and the fonts are packed into `plugin.js`, so themes switch instantly and work fully offline.
-- **The chat stays readable.** The art lives in the sidebar and the empty new-session screen. Once a conversation starts, it's text on a calm ground.
+- **The art steps down on shorter windows.** Below 1080px tall the bust shrinks to three quarters and the collage to half. Below 860px only the bust stays, and below 720px it is half size.
+- **The chat stays readable.** The art lives in the sidebar and an empty new chat. Once a conversation starts, it's text on a calm ground.
 
 ## Update or remove
 
@@ -127,22 +128,33 @@ hermes plugins update hermes-asgard
 hermes plugins remove hermes-asgard
 ```
 
-Or use **Capabilities → Plugins**: switch **Asgard** off to hide the themes, or remove it from there. If an Asgard theme was active, Hermes goes back to its default theme.
+Or use **Hermes Market → Plugins**: switch **Asgard** off to hide the themes, or remove it from there. If an Asgard theme was active, Hermes goes back to its default theme.
 
 ## What it touches
 
 - **Theme registration** through the Desktop plugin SDK, the same way any theme plugin adds itself to the picker.
-- **Style rules** that apply only while an Asgard theme is active, and disappear when you switch away.
-- **Fonts**, bundled inside the plugin under the [SIL Open Font License](LICENSES): IBM Plex Sans and IBM Plex Mono for the interface, and one wordmark face per god: Amarante (Odin), Germania One (Thor), Almendra (Freyja), New Rocker (Loki), Cormorant Unicase (Frigg), Spectral SC (Baldur), Grenze (Tyr), Eagle Lake (Heimdall), Pirata One (Hel), Federant (Skadi), MedievalSharp (Freyr), IM Fell DW Pica SC (Bragi).
+- **Style rules** that apply only while an Asgard theme is active, and disappear when you switch away. Colours, fonts and the terminal palette are the theme's own tokens; in the redesigned interface the rules also set Desktop's design tokens for the accent, the display face, the composer and the dividers.
+- **Following the terminal skin.** While a `asgard-<god>` terminal skin is active, Desktop switches to that god's full theme. The plugin reads the active theme with the SDK's `useTheme` and switches with `requestTheme`.
+- **Fonts**, bundled inside the plugin under the [SIL Open Font License](LICENSES): IBM Plex Sans and IBM Plex Mono for the interface, and one display face per god for the headings of the redesigned interface: Amarante (Odin), Germania One (Thor), Almendra (Freyja), New Rocker (Loki), Cormorant Unicase (Frigg), Spectral SC (Baldur), Grenze (Tyr), Eagle Lake (Heimdall), Pirata One (Hel), Federant (Skadi), MedievalSharp (Freyr), IM Fell DW Pica SC (Bragi).
 
 It makes no network requests, adds no agent tools, hooks, background processes or settings, and reads none of your data.
 
-The runic band, shield tabs and placement of the art style Hermes Desktop's own markup, because the plugin SDK has no slots for decoration yet. If a Desktop update renames that markup, those touches fall back to the plain palette. Nothing else breaks.
+A few touches still style Hermes Desktop's own markup, because the plugin SDK has no slot for them yet:
+
+| Touch | Desktop markup it styles | SDK seam that would replace it |
+| --- | --- | --- |
+| Sidebar art (bust and floor) | the sidebar pane, `[data-tree-group]:has([data-slot="sidebar"])` | a theme art field for the sidebar's head and foot |
+| Art over an empty new chat | `.discovery-landing-greeting` (redesigned), `.brand-wing` (classic) | a theme art field for the empty chat |
+| Shield on the active tab | `[data-tree-tab]` | a tab decoration token |
+| Rail name kept in the app's face | `.portal-nav-brand` | a brand font token separate from the display face |
+
+If a Desktop update renames that markup, those touches fall back to the plain palette. Nothing else breaks.
 
 ## Compatibility
 
 | Hermes Desktop | Platform | Status |
 | --- | --- | --- |
+| 0.23.6 (main 2911cdc4), redesigned and classic interface | macOS 27 (Apple silicon) | Tested |
 | 0.22.2 | Windows 11 | Tested |
 | 0.22.2 | macOS, Linux | Expected to work; not yet tested |
 
